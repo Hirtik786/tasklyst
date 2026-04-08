@@ -1,4 +1,5 @@
 # 🤖 AI Assistant
+<img width="1891" height="831" alt="image" src="https://github.com/user-attachments/assets/d9a0dbef-2b25-4692-9183-cc9aaf2170d4" />
 
 An intelligent AI Assistant built to automate tasks, answer queries, and assist users using modern AI capabilities.
 
